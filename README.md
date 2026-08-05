@@ -79,7 +79,7 @@ Find me at:</br>
 
 <div align='center'>
 
-[![Gmail](https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrovcb@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedbedor@gmail.com)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-478061?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/pedrobedor/)
 [![Itch.io](https://img.shields.io/badge/itch.io-478061?style=for-the-badge&logo=Itch.io&logoColor=white)](https://pedrovcb.itch.io/)
 

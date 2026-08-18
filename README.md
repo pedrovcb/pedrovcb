@@ -50,8 +50,8 @@ Hey there☕ </br>I'm Pedro V. C. Bedor!!
 ## Currently Learning ✏️
 
 - Front-End with React
-- Back-End with Django
 - Developing with Unity
+- Operating System Architecture
 
 <!---
 ## Currently Developing ⚙️

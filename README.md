@@ -44,6 +44,8 @@ Hey there☕ </br>I'm Pedro V. C. Bedor!!
 ![Figma](https://img.shields.io/badge/Figma-478061?style=for-the-badge&logo=figma&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-478061?style=for-the-badge&logo=notion&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-478061?style=for-the-badge&logo=slack&logoColor=white)
+</br>
+![Blender](https://img.shields.io/badge/blender-478061?style=for-the-badge&logo=blender&logoColor=white)
 
 </br>
 

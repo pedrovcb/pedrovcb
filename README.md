@@ -33,7 +33,7 @@ Hey there☕ </br>I'm Pedro V. C. Bedor!!
 ![Django](https://img.shields.io/badge/Django-478061?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/react-478061?style=for-the-badge&logo=react&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-478061?style=for-the-badge&logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-478061?style=for-the-badge&logo=arduino&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-478061?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-478061?style=for-the-badge&logo=vite&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-478061?style=for-the-badge&logo=npm&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-478061?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -46,6 +46,7 @@ Hey there☕ </br>I'm Pedro V. C. Bedor!!
 ![Slack](https://img.shields.io/badge/Slack-478061?style=for-the-badge&logo=slack&logoColor=white)
 </br>
 ![Blender](https://img.shields.io/badge/blender-478061?style=for-the-badge&logo=blender&logoColor=white)
+![Linear](https://img.shields.io/badge/linear-478061?style=for-the-badge&logo=linear&logoColor=white)
 
 </br>
 

@@ -3,7 +3,7 @@
 
 
 <h1 align='center'>
-Hey there☕ </br>I'm Pedro V. C. Bedor!!
+Hey there ☕ </br>I'm Pedro V. C. Bedor!!
 </h1>
 <div align='center'>Just a caffeine-powered computer science student diving </br>into everything i can learn. 
 </div> 
